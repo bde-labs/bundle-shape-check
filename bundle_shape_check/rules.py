@@ -1,0 +1,21 @@
+MAX_BYTES = 1000000
+MAX_JSON_DEPTH = 64
+MAX_TXS = 5
+MAX_INPUT_TXS = 100
+MAX_LIST = 64
+MIN_TIP_LAMPORTS = 1000
+FRONT_PREFIX = "jitodontfront"
+KINDS = ("sol_transfer", "other")
+RULE_ORDER = ("shape", "tip", "uncle-exposure", "dontfront")
+SEVERITIES = ("error", "warning", "info")
+USAGE = "error: expected BUNDLE.json --tip-accounts TIPS.json [--json]"
+BUNDLE_PATH = "bundle"
+
+SRC_EMPTY = "source: validator EmptyBatch"
+SRC_TOO_LARGE = "source: validator BundleTooLarge, limit 5"
+SRC_DUPLICATE = "source: validator DuplicateTransaction, by message hash"
+SRC_NO_TIP = "source: Jito docs, a tip to a tip account is needed"
+SRC_MIN_TIP = "source: Jito docs, minimum tip 1000 lamports"
+SRC_LOOKUP = "source: Jito docs, no address lookup tables for tip accounts"
+SRC_UNCLE = "source: Jito docs, uncle bandit section; advice, not enforced by the validator"
+SRC_FRONT = "source: Jito docs, jitodontfront"
