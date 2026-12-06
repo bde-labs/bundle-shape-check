@@ -1,0 +1,21 @@
+{
+  "txs": [
+    {
+      "message_hash": "hash-tip",
+      "signers": ["signer-a"],
+      "accounts": [{"key": "tip-account-2", "writable": true, "via_lookup_table": true}],
+      "instructions": [{"program": "system-program", "kind": "sol_transfer", "lamports": 500, "destination": "tip-account-2"}]
+    },
+    {
+      "message_hash": "hash-front",
+      "signers": ["signer-b"],
+      "accounts": [{"key": "jitodontfrontSAMPLE", "writable": true, "via_lookup_table": false}],
+      "instructions": [{"program": "swap-program", "kind": "other"}]
+    },
+    {
+      "message_hash": "hash-front",
+      "signers": ["signer-b"],
+      "instructions": [{"program": "swap-program", "kind": "other"}]
+    }
+  ]
+}
